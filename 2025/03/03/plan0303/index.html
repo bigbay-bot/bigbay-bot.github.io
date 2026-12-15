@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <meta name="author" content="二狗">
+
+
+    <meta name="subtitle" content="生活记录">
+
+
+
+
+<title>2025-3-3 计划 | Bay Max</title>
+
+
+
+    <link rel="icon" href="/favicon.ico">
+
+
+
+
+    <!-- stylesheets list from _config.yml -->
+    
+    <link rel="stylesheet" href="/css/style.css">
+    
+    <link rel="stylesheet" href="/css/site.css">
+    
+
+
+
+    <!-- scripts list from _config.yml -->
+    
+    <script src="/js/script.js"></script>
+    
+    <script src="/js/tocbot.min.js"></script>
+    
+
+
+
+    
+    
+        
+    
+
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+<body>
+    <script>
+        // this function is used to check current theme before page loaded.
+        (() => {
+            const currentTheme = window.localStorage && window.localStorage.getItem('theme') || '';
+            const isDark = currentTheme === 'dark';
+            const pagebody = document.getElementsByTagName('body')[0]
+            if (isDark) {
+                pagebody.classList.add('dark-theme');
+                // mobile
+                document.getElementById("mobile-toggle-theme").innerText = "· 深色"
+            } else {
+                pagebody.classList.remove('dark-theme');
+                // mobile
+                document.getElementById("mobile-toggle-theme").innerText = "· 浅色"
+            }
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">首页</a></div>
+            <div class="menu navbar-right">
+                
+                    <a class="menu-item" href="/archives">文章</a>
+                
+                    <a class="menu-item" href="/category">分类</a>
+                
+                    <a class="menu-item" href="/tag">标签</a>
+                
+                    <a class="menu-item" href="/guestbook">留言</a>
+                
+                    <a class="menu-item" href="/about">关于</a>
+                
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+    
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">首页</a><a id="mobile-toggle-theme">·&nbsp;浅色</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">&#9776; 菜单</div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                
+                    <a class="menu-item" href="/archives">文章</a>
+                
+                    <a class="menu-item" href="/category">分类</a>
+                
+                    <a class="menu-item" href="/tag">标签</a>
+                
+                    <a class="menu-item" href="/guestbook">留言</a>
+                
+                    <a class="menu-item" href="/about">关于</a>
+                
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if(toggleMenu.classList.contains("active")){
+           toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        }else{
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+    
+    
+        <div class="post-toc">
+    <div class="tocbot-list">
+    </div>
+    <div class="tocbot-list-menu">
+        <a class="tocbot-toc-expand" onclick="expand_toc()">Expand all</a>
+        <a onclick="go_top()">Back to top</a>
+        <a onclick="go_bottom()">Go to bottom</a>
+    </div>
+</div>
+
+<script>
+    var tocbot_timer;
+    var DEPTH_MAX = 6; // 为 6 时展开所有
+    var tocbot_default_config = {
+        tocSelector: '.tocbot-list',
+        contentSelector: '.post-content',
+        headingSelector: 'h1, h2, h3, h4, h5',
+        orderedList: false,
+        scrollSmooth: true,
+        onClick: extend_click,
+    };
+
+    function extend_click() {
+        clearTimeout(tocbot_timer);
+        tocbot_timer = setTimeout(function() {
+            tocbot.refresh(obj_merge(tocbot_default_config, {
+                hasInnerContainers: true
+            }));
+        }, 420); // 这个值是由 tocbot 源码里定义的 scrollSmoothDuration 得来的
+    }
+
+    document.ready(function() {
+        tocbot.init(obj_merge(tocbot_default_config, {
+            collapseDepth: 1
+        }));
+    });
+
+    function expand_toc() {
+        var b = document.querySelector('.tocbot-toc-expand');
+        var expanded = b.getAttribute('data-expanded');
+        expanded ? b.removeAttribute('data-expanded') : b.setAttribute('data-expanded', true);
+        tocbot.refresh(obj_merge(tocbot_default_config, {
+            collapseDepth: expanded ? 1 : DEPTH_MAX
+        }));
+        b.innerText = expanded ? 'Expand all' : 'Collapse all';
+    }
+
+    function go_top() {
+        window.scrollTo(0, 0);
+    }
+
+    function go_bottom() {
+        window.scrollTo(0, document.body.scrollHeight);
+    }
+
+    function obj_merge(target, source) {
+        for (var item in source) {
+            if (source.hasOwnProperty(item)) {
+                target[item] = source[item];
+            }
+        }
+        return target;
+    }
+</script>
+    
+
+    
+    <article class="post-wrap">
+        <header class="post-header">
+            <h1 class="post-title">2025-3-3 计划</h1>
+            
+                <div class="post-meta">
+                    
+                        Author: <a itemprop="author" rel="author" href="/">二狗</a>
+                    
+
+                    
+                        <span class="post-time">
+                        Date: <a href="#">March 3, 2025&nbsp;&nbsp;21:39:54</a>
+                        </span>
+                    
+                    
+                </div>
+            
+        </header>
+
+        <div class="post-content">
+            <h1 id="未来一周的业余学习安排"><a href="#未来一周的业余学习安排" class="headerlink" title="未来一周的业余学习安排"></a>未来一周的业余学习安排</h1><p>在工作之余提升技能和扩展知识面非常重要。以下是一份兼顾技术提升、项目实践以及思考总结的学习计划：</p>
+<hr>
+<h2 id="周一：基础打牢与技术阅读"><a href="#周一：基础打牢与技术阅读" class="headerlink" title="周一：基础打牢与技术阅读"></a>周一：基础打牢与技术阅读</h2><ul>
+<li><strong>Spring cloud 实战</strong><br>完成 Consul 服务注册与发现的代码实现，边实现代码边整理笔记，总结关键概念。</li>
+<li><strong>语言学习10分钟</strong></li>
+</ul>
+<blockquote>
+<p>尚硅谷SpringCloud教程，springcloud从入门到大牛<a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1gW421P7RD/?spm_id_from=333.1387.favlist.content.click">跳转地址</a></p>
+</blockquote>
+<hr>
+<h2 id="周二：LoadBalancer-负载均衡服务调用"><a href="#周二：LoadBalancer-负载均衡服务调用" class="headerlink" title="周二：LoadBalancer 负载均衡服务调用"></a>周二：LoadBalancer 负载均衡服务调用</h2><ul>
+<li><strong>输出一篇相关技术的关键概念总结</strong></li>
+<li><strong>代码实现</strong></li>
+</ul>
+<hr>
+<h2 id="周三-OpenFeign-服务接口调用"><a href="#周三-OpenFeign-服务接口调用" class="headerlink" title="周三: OpenFeign 服务接口调用"></a>周三: OpenFeign 服务接口调用</h2><ul>
+<li><strong>输出一篇相关技术的关键概念总结</strong></li>
+<li><strong>代码实现</strong></li>
+</ul>
+<hr>
+<h2 id="周四：CircuitBreaker断路由"><a href="#周四：CircuitBreaker断路由" class="headerlink" title="周四：CircuitBreaker断路由"></a>周四：CircuitBreaker断路由</h2><ul>
+<li><strong>输出一篇相关技术的关键概念总结</strong></li>
+<li><strong>代码实现</strong></li>
+</ul>
+<hr>
+<h2 id="周五：Sleuth-Micrometer-ZipKin分布式链路追踪-GateWay新一代网关"><a href="#周五：Sleuth-Micrometer-ZipKin分布式链路追踪-GateWay新一代网关" class="headerlink" title="周五：Sleuth(Micrometer) ZipKin分布式链路追踪 GateWay新一代网关"></a>周五：Sleuth(Micrometer) ZipKin分布式链路追踪 GateWay新一代网关</h2><ul>
+<li><strong>输出一篇相关技术的关键概念总结</strong></li>
+<li><strong>代码实现</strong></li>
+</ul>
+<hr>
+<h2 id="周六：灵活安排与扩展视野"><a href="#周六：灵活安排与扩展视野" class="headerlink" title="周六：灵活安排与扩展视野"></a>周六：灵活安排与扩展视野</h2><ul>
+<li><strong>深入实践</strong><br>利用2-3小时投入到个人项目或参与开源项目代码贡献中，动手实践提升解决实际问题的能力。</li>
+<li><strong>行业动态与社群交流</strong><br>浏览技术论坛、关注前沿资讯（如新技术动态、行业报告等），参加线上讨论或技术沙龙，拓宽视野。</li>
+<li><strong>自由学习</strong><br>根据个人兴趣阅读技术文章、观看技术访谈，或整理未来的学习计划。</li>
+</ul>
+<hr>
+<h2 id="周日：休息与规划调整"><a href="#周日：休息与规划调整" class="headerlink" title="周日：休息与规划调整"></a>周日：休息与规划调整</h2><ul>
+<li><strong>全天：休息与放松</strong><br>调整心态，适当休息，为新一周积蓄能量。</li>
+<li><strong>傍晚：周总结</strong><br>对这一周的学习成果进行总结，记录成功经验和待改进之处，为下周制定更适合的学习计划。</li>
+</ul>
+<hr>
+<p><em>这份学习安排旨在平衡知识学习、实践操作和思考总结，灵活调整其中的内容和时间，以适应个人实际情况和学习进度。希望它能为你的业余学习提供一个有益的参考。</em></p>
+
+        </div>
+
+        
+            <section class="post-copyright">
+                
+                    <p class="copyright-item">
+                        <span>Author:</span>
+                        <span>二狗</span>
+                    </p>
+                
+                
+                    <p class="copyright-item">
+                        <span>Permalink:</span>
+                        <span><a href="https://bigbay-bot.github.io/2025/03/03/plan0303/">https://bigbay-bot.github.io/2025/03/03/plan0303/</a></span>
+                    </p>
+                
+                
+                    <p class="copyright-item">
+                        <span>License:</span>
+                        <span>Copyright (c) 2019 <a target="_blank" rel="noopener" href="http://creativecommons.org/licenses/by-nc/4.0/">CC-BY-NC-4.0</a> LICENSE</span>
+                    </p>
+                
+                
+                     <p class="copyright-item">
+                         <span>Slogan:</span>
+                         <span>Do you believe in <strong>LOVE</strong>?</span>
+                     </p>
+                
+
+            </section>
+        
+        <section class="post-tags">
+            <div>
+                <span>Tag(s):</span>
+                <span class="tag">
+                    
+                    
+                        <a href="/tags/%E5%AD%A6%E4%B9%A0/"># 学习</a>
+                    
+                        <a href="/tags/%E8%AE%A1%E5%88%92/"># 计划</a>
+                    
+                        
+                </span>
+            </div>
+            <div>
+                <a href="javascript:window.history.back();">返回</a>
+                <span>· </span>
+                <a href="/">首页</a>
+            </div>
+        </section>
+        <section class="post-nav">
+            
+                <a class="prev" rel="prev" href="/2025/03/03/firstPage/">最近的感悟</a>
+            
+            
+            <a class="next" rel="next" href="/2026/05/23/cbr500r/">梦中情车</a>
+            
+        </section>
+
+
+        <section class="giscus-section" aria-labelledby="comments-title">
+            <h2 id="comments-title">评论</h2>
+            <script src="https://giscus.app/client.js"
+                    data-repo="bigbay-bot/bigbay-bot.github.io"
+                    data-repo-id="R_kgDON8pdqg"
+                    data-category="General"
+                    data-category-id="DIC_kwDON8pdqs4C9r4E"
+                    data-mapping="pathname"
+                    data-strict="0"
+                    data-reactions-enabled="1"
+                    data-emit-metadata="0"
+                    data-input-position="bottom"
+                    data-theme="preferred_color_scheme"
+                    data-lang="zh-CN"
+                    crossorigin="anonymous"
+                    async>
+            </script>
+        </section>
+
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© 二狗 | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>
